@@ -33,8 +33,8 @@ android {
         applicationId = "com.sebstech.telebeam"
         minSdk = 24
         targetSdk = 37
-        versionCode = 106
-        versionName = "1.0.2"
+        versionCode = 108
+        versionName = "1.0.4"
 
         externalNativeBuild {
             cmake {

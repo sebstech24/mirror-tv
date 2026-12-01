@@ -1,9 +1,0 @@
-renders/
-snapshots/
-*.mp4
-*.mov
-*.webm
-node_modules/
-.hyperframes/
-review/
-music/takes/
