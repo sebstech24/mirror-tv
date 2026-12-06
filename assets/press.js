@@ -19,10 +19,14 @@
   }
 
   function done(btn, ok) {
+    // The words come from the button's data- attributes, in the page's language (English if one is missing).
     var label = btn.getAttribute("data-label") || "Copy";
-    btn.textContent = ok ? "Copied" : "Select and copy";
+    btn.textContent = ok ? (btn.getAttribute("data-done") || "Copied") : (btn.getAttribute("data-retry") || "Select and copy");
     btn.classList.toggle("is-done", ok);
-    if (status) { status.textContent = ok ? "Copied to the clipboard." : "Copying failed. Select the text and copy it."; }
+    if (status) {
+      status.textContent = ok ? (btn.getAttribute("data-ok") || "Copied to the clipboard.")
+        : (btn.getAttribute("data-fail") || "Copying failed. Select the text and copy it.");
+    }
     setTimeout(function () {
       btn.textContent = label;
       btn.classList.remove("is-done");

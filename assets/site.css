@@ -440,6 +440,8 @@ a.card:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--acc
 
 /* Inline CTA after the pairing steps */
 .how-cta{text-align:center;margin-top:var(--sp-2xl)}
+/* Long translated guide labels wrap instead of running off a phone screen. */
+nav.how-cta>.btn{white-space:normal;max-width:100%;text-align:center}
 .how-cta-line{font-size:18px;font-weight:600;letter-spacing:0;margin-bottom:var(--sp-l)}
 
 /* Pricing */
