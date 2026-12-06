@@ -302,7 +302,7 @@
     <string name="redeem_settings_desc">Tem um código promocional ou vale-presente? Resgate no Google Play.</string>
     <string name="redeem_elsewhere">Resgate o código em play.google.com/redeem em um celular ou computador e depois volte aqui.</string>
     <string name="unlimited_restored">Telebeam Unlimited desbloqueado.</string>
-    <string name="unlimited_not_found">Nenhuma compra encontrada nesta Conta do Google.</string>
+    <string name="unlimited_not_found">Nenhuma compra encontrada ainda. Resgatou um código em outro lugar? Escolha esse plano: o Google Play não cobra duas vezes.</string>
     <string name="unlimited_play_unavailable">Não foi possível acessar o Google Play agora. Tente de novo em instantes.</string>
     <string name="unlimited_manage_in_play">Abra o Google Play → Pagamentos e assinaturas para gerenciar seu plano.</string>
     <string name="section_mirroring">Espelhamento</string>

@@ -284,7 +284,7 @@
     <string name="redeem_settings_desc">Aveți un cod promoțional sau un card cadou? Valorificați-l cu Google Play.</string>
     <string name="redeem_elsewhere">Valorificați codul la play.google.com/redeem pe un telefon sau computer, apoi reveniți aici.</string>
     <string name="unlimited_restored">Telebeam Unlimited este deblocat.</string>
-    <string name="unlimited_not_found">Nu s-a găsit nicio achiziție în acest cont Google.</string>
+    <string name="unlimited_not_found">Nicio achiziție găsită încă. Ai folosit un cod în altă parte? Alege același plan: Google Play nu te taxează de două ori.</string>
     <string name="unlimited_play_unavailable">Google Play nu este disponibil momentan. Reîncercați în câteva momente.</string>
     <string name="unlimited_manage_in_play">Deschideți Google Play → Plăți și abonamente pentru a vă gestiona planul.</string>
     <string name="section_mirroring">Oglindire</string>

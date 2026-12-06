@@ -287,7 +287,7 @@
     <string name="redeem_settings_desc">Masz kod promocyjny lub podarunkowy? Zrealizuj go w Google Play.</string>
     <string name="redeem_elsewhere">Zrealizuj kod na play.google.com/redeem na telefonie lub komputerze, a potem wróć tutaj.</string>
     <string name="unlimited_restored">Telebeam Unlimited jest odblokowany.</string>
-    <string name="unlimited_not_found">Nie znaleziono zakupu na tym koncie Google.</string>
+    <string name="unlimited_not_found">Nie znaleziono jeszcze zakupu. Kod zrealizowany gdzie indziej? Wybierz ten plan: Google Play nie pobierze opłaty dwa razy.</string>
     <string name="unlimited_play_unavailable">Google Play jest teraz niedostępny. Spróbuj ponownie za chwilę.</string>
     <string name="unlimited_manage_in_play">Aby zarządzać planem, otwórz Google Play → Płatności i subskrypcje.</string>
     <string name="section_mirroring">Klonowanie</string>

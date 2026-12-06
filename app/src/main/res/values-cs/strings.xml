@@ -287,7 +287,7 @@
     <string name="redeem_settings_desc">Máš promo nebo dárkový kód? Uplatni ho v Google Play.</string>
     <string name="redeem_elsewhere">Uplatni kód na play.google.com/redeem v telefonu nebo počítači a pak se sem vrať.</string>
     <string name="unlimited_restored">Telebeam Unlimited je odemčený.</string>
-    <string name="unlimited_not_found">Na tomto účtu Google nebyl nalezen žádný nákup.</string>
+    <string name="unlimited_not_found">Zatím nebyl nalezen žádný nákup. Uplatnili jste kód jinde? Vyberte stejný tarif: Google Play nebude účtovat dvakrát.</string>
     <string name="unlimited_play_unavailable">Google Play teď není dostupný. Zkus to znovu za chvíli.</string>
     <string name="unlimited_manage_in_play">Tarif spravuješ v Google Play → Platby a předplatná.</string>
     <string name="section_mirroring">Zrcadlení</string>

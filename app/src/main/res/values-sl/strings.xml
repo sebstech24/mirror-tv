@@ -287,7 +287,7 @@
     <string name="redeem_settings_desc">Imaš promocijsko ali darilno kodo? Unovči jo v Google Play.</string>
     <string name="redeem_elsewhere">Kodo unovči na play.google.com/redeem v telefonu ali računalniku, nato se vrni sem.</string>
     <string name="unlimited_restored">Telebeam Unlimited je odklenjen.</string>
-    <string name="unlimited_not_found">Za ta račun Google ni bil najden noben nakup.</string>
+    <string name="unlimited_not_found">Nakup še ni najden. Ste kodo unovčili drugje? Izberite isti paket: Google Play vam ne bo zaračunal dvakrat.</string>
     <string name="unlimited_play_unavailable">Google Play trenutno ni dosegljiv. Poskusi znova čez trenutek.</string>
     <string name="unlimited_manage_in_play">Za upravljanje paketa odpri Google Play → Plačila in naročnine.</string>
     <string name="section_mirroring">Zrcaljenje</string>

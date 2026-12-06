@@ -284,7 +284,7 @@
     <string name="redeem_settings_desc">¿Tienes un código promocional o de regalo? Canjéalo con Google Play.</string>
     <string name="redeem_elsewhere">Canjea el código en play.google.com/redeem desde un teléfono o un ordenador y vuelve aquí.</string>
     <string name="unlimited_restored">Telebeam Unlimited está desbloqueado.</string>
-    <string name="unlimited_not_found">No se ha encontrado ninguna compra en esta cuenta de Google.</string>
+    <string name="unlimited_not_found">Aún no hay ninguna compra. ¿Canjeaste un código en otro sitio? Elige ese plan: Google Play no cobra dos veces.</string>
     <string name="unlimited_play_unavailable">No se puede conectar con Google Play ahora mismo. Inténtalo de nuevo en un momento.</string>
     <string name="unlimited_manage_in_play">Abre Google Play → Pagos y suscripciones para gestionar tu plan.</string>
     <string name="section_mirroring">Duplicación</string>

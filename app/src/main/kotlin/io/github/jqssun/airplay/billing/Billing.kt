@@ -32,6 +32,7 @@ import io.github.jqssun.airplay.billing.Entitlement.MONTHLY_BASE_PLAN
 import io.github.jqssun.airplay.billing.Entitlement.MONTHLY_ID
 import io.github.jqssun.airplay.get
 import kotlinx.coroutines.MainScope
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
@@ -216,14 +217,32 @@ object Billing : PurchasesUpdatedListener {
         }
     }
 
-    fun restore(activity: Activity) = refresh { owned ->
-        val msg = when (owned) {
-            true -> R.string.unlimited_restored
-            false -> R.string.unlimited_not_found
-            null -> R.string.unlimited_play_unavailable
+    private var _restoring = false
+
+    /**
+     * Play answers from the TV's own copy of the account's purchases, which can lag behind a code redeemed on a
+     * phone or computer, so ask a few times before saying nothing was found. If it still lags, buying the same
+     * plan makes Play check its servers: it answers "already owned" (no charge) and [onPurchasesUpdated] unlocks.
+     */
+    fun restore(activity: Activity, tries: Int = RESTORE_TRIES) {
+        if (_restoring && tries == RESTORE_TRIES) return
+        _restoring = true
+        refresh { owned ->
+            if (owned == false && tries > 1) {
+                _scope.launch { delay(RESTORE_GAP_MS); restore(activity, tries - 1) }
+                return@refresh
+            }
+            _restoring = false
+            val msg = when (owned) {
+                true -> R.string.unlimited_restored
+                false -> R.string.unlimited_not_found
+                null -> R.string.unlimited_play_unavailable
+            }
+            Toast.makeText(activity, msg, Toast.LENGTH_LONG).show()
         }
-        Toast.makeText(activity, msg, Toast.LENGTH_LONG).show()
     }
+    private const val RESTORE_TRIES = 3
+    private const val RESTORE_GAP_MS = 3000L
 
     /**
      * Opens Google Play's redeem page (with [code] filled in when given). The app re-checks purchases when it comes

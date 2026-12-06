@@ -299,7 +299,7 @@
     <string name="redeem_settings_desc">Hast du einen Aktions- oder Geschenkcode? Löse ihn bei Google Play ein.</string>
     <string name="redeem_elsewhere">Löse den Code auf einem Handy oder Computer unter play.google.com/redeem ein und komm dann hierher zurück.</string>
     <string name="unlimited_restored">Telebeam Unlimited ist freigeschaltet.</string>
-    <string name="unlimited_not_found">Kein Kauf in diesem Google-Konto gefunden.</string>
+    <string name="unlimited_not_found">Noch kein Kauf gefunden. Code woanders eingelöst? Wähle dieses Abo: Google Play bucht nicht doppelt ab.</string>
     <string name="unlimited_play_unavailable">Google Play ist gerade nicht erreichbar. Versuch es gleich noch mal.</string>
     <string name="unlimited_manage_in_play">Öffne Google Play → Zahlungen und Abos, um dein Abo zu verwalten.</string>
     <string name="section_mirroring">Spiegeln</string>

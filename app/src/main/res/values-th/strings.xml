@@ -297,7 +297,7 @@
     <string name="redeem_settings_desc">มีรหัสโปรโมชันหรือรหัสของขวัญไหม แลกรหัสได้ใน Google Play</string>
     <string name="redeem_elsewhere">แลกรหัสที่ play.google.com/redeem บนโทรศัพท์หรือคอมพิวเตอร์ แล้วกลับมาที่นี่</string>
     <string name="unlimited_restored">ปลดล็อก Telebeam Unlimited แล้ว</string>
-    <string name="unlimited_not_found">ไม่พบการซื้อในบัญชี Google นี้</string>
+    <string name="unlimited_not_found">ยังไม่พบการซื้อ แลกโค้ดในอุปกรณ์อื่นแล้วใช่ไหม เลือกแพ็กเกจเดิม Google Play จะไม่เรียกเก็บเงินซ้ำ</string>
     <string name="unlimited_play_unavailable">ติดต่อ Google Play ไม่ได้ในขณะนี้ โปรดลองอีกครั้งในอีกสักครู่</string>
     <string name="unlimited_manage_in_play">เปิด Google Play → การชำระเงินและการสมัครใช้บริการ เพื่อจัดการแพ็กเกจของคุณ</string>
     <string name="section_mirroring">การสะท้อนภาพหน้าจอ</string>

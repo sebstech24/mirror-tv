@@ -296,7 +296,7 @@
     <string name="redeem_settings_desc">Punya kode promo atau kode hadiah? Tukarkan dengan Google Play.</string>
     <string name="redeem_elsewhere">Tukarkan kode di play.google.com/redeem melalui ponsel atau komputer, lalu kembali ke sini.</string>
     <string name="unlimited_restored">Telebeam Unlimited sudah aktif.</string>
-    <string name="unlimited_not_found">Tidak ada pembelian di Akun Google ini.</string>
+    <string name="unlimited_not_found">Belum ada pembelian yang ditemukan. Menukarkan kode di perangkat lain? Pilih paket yang sama: Google Play tidak akan menagih dua kali.</string>
     <string name="unlimited_play_unavailable">Google Play tidak dapat dijangkau saat ini. Coba lagi sebentar lagi.</string>
     <string name="unlimited_manage_in_play">Buka Google Play → Pembayaran &amp; langganan untuk mengelola paket Anda.</string>
     <string name="section_mirroring">Pencerminan</string>

@@ -284,7 +284,7 @@
     <string name="redeem_settings_desc">Vous avez un code promo ou une carte cadeau ? Utilisez-le avec Google Play.</string>
     <string name="redeem_elsewhere">Utilisez le code sur play.google.com/redeem depuis un téléphone ou un ordinateur, puis revenez ici.</string>
     <string name="unlimited_restored">Telebeam Unlimited est débloqué.</string>
-    <string name="unlimited_not_found">Aucun achat trouvé sur ce compte Google.</string>
+    <string name="unlimited_not_found">Aucun achat trouvé pour l\'instant. Code utilisé ailleurs ? Choisissez cette offre : Google Play ne facture pas deux fois.</string>
     <string name="unlimited_play_unavailable">Google Play est inaccessible pour le moment. Réessayez dans un instant.</string>
     <string name="unlimited_manage_in_play">Ouvrez Google Play → Paiements et abonnements pour gérer votre formule.</string>
     <string name="section_mirroring">Recopie</string>

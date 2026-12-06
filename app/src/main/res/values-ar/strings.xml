@@ -312,7 +312,7 @@
     <string name="redeem_settings_desc">هل لديك رمز ترويجي أو رمز هدية؟ استرده عبر Google Play.</string>
     <string name="redeem_elsewhere">استرد الرمز على play.google.com/redeem من هاتف أو كمبيوتر، ثم عُد إلى هنا.</string>
     <string name="unlimited_restored">تم فتح Telebeam Unlimited.</string>
-    <string name="unlimited_not_found">لم يتم العثور على أي عملية شراء في حساب Google هذا.</string>
+    <string name="unlimited_not_found">لم يتم العثور على عملية شراء بعد. هل استبدلت رمزًا على جهاز آخر؟ اختر الخطة نفسها، ولن يحاسبك Google Play مرتين.</string>
     <string name="unlimited_play_unavailable">يتعذّر الوصول إلى Google Play حاليًا. أعد المحاولة بعد قليل.</string>
     <string name="unlimited_manage_in_play">افتح Google Play ← الدفعات والاشتراكات لإدارة خطتك.</string>
     <string name="section_mirroring">محاكاة الشاشة</string>

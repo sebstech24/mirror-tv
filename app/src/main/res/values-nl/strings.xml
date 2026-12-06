@@ -299,7 +299,7 @@
     <string name="redeem_settings_desc">Heb je een promo- of cadeaucode? Wissel hem in via Google Play.</string>
     <string name="redeem_elsewhere">Wissel de code in op play.google.com/redeem op een telefoon of computer en kom dan hier terug.</string>
     <string name="unlimited_restored">Telebeam Unlimited is ontgrendeld.</string>
-    <string name="unlimited_not_found">Geen aankoop gevonden op dit Google-account.</string>
+    <string name="unlimited_not_found">Nog geen aankoop gevonden. Code ergens anders ingewisseld? Kies dat abonnement: Google Play rekent niet dubbel af.</string>
     <string name="unlimited_play_unavailable">Google Play is nu niet bereikbaar. Probeer het zo opnieuw.</string>
     <string name="unlimited_manage_in_play">Open Google Play → Betalingen en abonnementen om je abonnement te beheren.</string>
     <string name="section_mirroring">Synchrone weergave</string>

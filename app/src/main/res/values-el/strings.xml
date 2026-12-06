@@ -299,7 +299,7 @@
     <string name="redeem_settings_desc">Έχετε κωδικό προσφοράς ή δώρου; Εξαργυρώστε τον στο Google Play.</string>
     <string name="redeem_elsewhere">Εξαργυρώστε τον κωδικό στο play.google.com/redeem από τηλέφωνο ή υπολογιστή και μετά επιστρέψτε εδώ.</string>
     <string name="unlimited_restored">Το Telebeam Unlimited ξεκλειδώθηκε.</string>
-    <string name="unlimited_not_found">Δεν βρέθηκε αγορά σε αυτόν τον λογαριασμό Google.</string>
+    <string name="unlimited_not_found">Δεν βρέθηκε ακόμα αγορά. Εξαργυρώσατε κωδικό αλλού; Επιλέξτε το ίδιο πρόγραμμα: το Google Play δεν χρεώνει δύο φορές.</string>
     <string name="unlimited_play_unavailable">Το Google Play δεν είναι διαθέσιμο αυτή τη στιγμή. Δοκιμάστε ξανά σε λίγο.</string>
     <string name="unlimited_manage_in_play">Ανοίξτε το Google Play → Πληρωμές και συνδρομές για να διαχειριστείτε το πρόγραμμά σας.</string>
     <string name="section_mirroring">Κατοπτρισμός</string>

@@ -330,7 +330,7 @@
     <string name="redeem_settings_desc">Have a promo or gift code? Redeem it with Google Play.</string>
     <string name="redeem_elsewhere">Redeem the code at play.google.com/redeem on a phone or computer, then come back here.</string>
     <string name="unlimited_restored">Telebeam Unlimited is unlocked.</string>
-    <string name="unlimited_not_found">No purchase found on this Google account.</string>
+    <string name="unlimited_not_found">No purchase found yet. Redeemed a code elsewhere? Choose that plan: Google Play won\'t charge you twice.</string>
     <string name="unlimited_play_unavailable">Google Play isn\'t reachable right now. Try again in a moment.</string>
     <string name="unlimited_manage_in_play">Open Google Play → Payments &amp; subscriptions to manage your plan.</string>
     <string name="section_mirroring">Mirroring</string>

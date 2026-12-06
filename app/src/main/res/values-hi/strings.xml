@@ -300,7 +300,7 @@
     <string name="redeem_settings_desc">क्या आपके पास प्रोमो या गिफ़्ट कोड है? उसे Google Play से रिडीम करें।</string>
     <string name="redeem_elsewhere">फ़ोन या कंप्यूटर पर play.google.com/redeem पर कोड रिडीम करें, फिर यहां वापस आएं।</string>
     <string name="unlimited_restored">Telebeam Unlimited अनलॉक हो गया है।</string>
-    <string name="unlimited_not_found">इस Google खाते पर कोई खरीदारी नहीं मिली।</string>
+    <string name="unlimited_not_found">अभी तक कोई खरीदारी नहीं मिली। क्या आपने किसी दूसरे डिवाइस पर कोड रिडीम किया है? वही प्लान चुनें: Google Play दोबारा शुल्क नहीं लेगा।</string>
     <string name="unlimited_play_unavailable">अभी Google Play से कनेक्ट नहीं हो पा रहा है। थोड़ी देर में फिर से कोशिश करें।</string>
     <string name="unlimited_manage_in_play">अपना प्लान मैनेज करने के लिए Google Play → पेमेंट और सदस्यताएं खोलें।</string>
     <string name="section_mirroring">मिररिंग</string>

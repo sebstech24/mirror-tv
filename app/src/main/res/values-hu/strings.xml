@@ -281,7 +281,7 @@
     <string name="redeem_settings_desc">Promóciós vagy ajándékkódod van? Váltsd be a Google Playen.</string>
     <string name="redeem_elsewhere">Váltsd be a kódot a play.google.com/redeem oldalon telefonról vagy számítógépről, majd gyere vissza ide.</string>
     <string name="unlimited_restored">A Telebeam Unlimited feloldva.</string>
-    <string name="unlimited_not_found">Ezen a Google-fiókon nem található vásárlás.</string>
+    <string name="unlimited_not_found">Még nem található vásárlás. Máshol váltott be kódot? Válassza ugyanazt a csomagot: a Google Play nem számláz kétszer.</string>
     <string name="unlimited_play_unavailable">A Google Play most nem érhető el. Próbáld újra egy kicsit később.</string>
     <string name="unlimited_manage_in_play">A csomagod kezeléséhez nyisd meg a Google Play → Fizetések és előfizetések menüt.</string>
     <string name="section_mirroring">Tükrözés</string>

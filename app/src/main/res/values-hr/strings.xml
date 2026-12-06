@@ -284,7 +284,7 @@
     <string name="redeem_settings_desc">Imaš promotivni kôd ili kôd za poklon? Iskoristi ga na Google Playu.</string>
     <string name="redeem_elsewhere">Iskoristi kôd na play.google.com/redeem na telefonu ili računalu, a zatim se vrati ovamo.</string>
     <string name="unlimited_restored">Telebeam Unlimited je otključan.</string>
-    <string name="unlimited_not_found">Na ovom Google računu nije pronađena kupnja.</string>
+    <string name="unlimited_not_found">Kupnja još nije pronađena. Iskoristili ste kod negdje drugdje? Odaberite isti paket: Google Play neće naplatiti dvaput.</string>
     <string name="unlimited_play_unavailable">Google Play trenutačno nije dostupan. Pokušaj ponovno za trenutak.</string>
     <string name="unlimited_manage_in_play">Otvori Google Play → Plaćanja i pretplate za upravljanje planom.</string>
     <string name="section_mirroring">Zrcaljenje</string>

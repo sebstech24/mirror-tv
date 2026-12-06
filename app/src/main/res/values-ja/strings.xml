@@ -296,7 +296,7 @@
     <string name="redeem_settings_desc">プロモーションコードやギフトコードをお持ちですか？Google Play で利用できます。</string>
     <string name="redeem_elsewhere">スマートフォンやパソコンで play.google.com/redeem からコードを利用してから、ここに戻ってきてください。</string>
     <string name="unlimited_restored">Telebeam Unlimited のロックが解除されました。</string>
-    <string name="unlimited_not_found">この Google アカウントでは購入が見つかりません。</string>
+    <string name="unlimited_not_found">購入がまだ見つかりません。別の端末でコードを使いましたか？同じプランを選んでください。Google Play で二重に請求されることはありません。</string>
     <string name="unlimited_play_unavailable">現在 Google Play に接続できません。しばらくしてからもう一度お試しください。</string>
     <string name="unlimited_manage_in_play">プランを管理するには、Google Play →「お支払いと定期購入」を開いてください。</string>
     <string name="section_mirroring">ミラーリング</string>

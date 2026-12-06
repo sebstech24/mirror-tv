@@ -299,7 +299,7 @@
     <string name="redeem_settings_desc">Promosyon veya hediye kodunuz mu var? Google Play ile kullanın.</string>
     <string name="redeem_elsewhere">Kodu telefon veya bilgisayarda play.google.com/redeem adresinde kullanın, ardından buraya dönün.</string>
     <string name="unlimited_restored">Telebeam Unlimited’in kilidi açıldı.</string>
-    <string name="unlimited_not_found">Bu Google hesabında satın alım bulunamadı.</string>
+    <string name="unlimited_not_found">Henüz satın alma bulunamadı. Kodu başka yerde mi kullandınız? O planı seçin: Google Play iki kez ücret almaz.</string>
     <string name="unlimited_play_unavailable">Google Play’e şu anda ulaşılamıyor. Biraz sonra tekrar deneyin.</string>
     <string name="unlimited_manage_in_play">Planınızı yönetmek için Google Play → Ödemeler ve abonelikler bölümünü açın.</string>
     <string name="section_mirroring">Yansıtma</string>

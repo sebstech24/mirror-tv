@@ -299,7 +299,7 @@
     <string name="redeem_settings_desc">Onko sinulla tarjous- tai lahjakoodi? Lunasta se Google Playssa.</string>
     <string name="redeem_elsewhere">Lunasta koodi osoitteessa play.google.com/redeem puhelimella tai tietokoneella ja palaa sitten tänne.</string>
     <string name="unlimited_restored">Telebeam Unlimited on avattu.</string>
-    <string name="unlimited_not_found">Tällä Google-tilillä ei löytynyt ostoja.</string>
+    <string name="unlimited_not_found">Ostoa ei vielä löytynyt. Lunastitko koodin muualla? Valitse sama tilaus: Google Play ei veloita kahdesti.</string>
     <string name="unlimited_play_unavailable">Google Playhin ei juuri nyt saada yhteyttä. Yritä hetken päästä uudelleen.</string>
     <string name="unlimited_manage_in_play">Hallitse tilaustasi: avaa Google Play → Maksut ja tilaukset.</string>
     <string name="section_mirroring">Peilaus</string>

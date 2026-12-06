@@ -296,7 +296,7 @@
     <string name="redeem_settings_desc">프로모션 코드나 기프트 코드가 있나요? Google Play에서 사용하세요.</string>
     <string name="redeem_elsewhere">휴대전화나 컴퓨터에서 play.google.com/redeem에 접속해 코드를 사용한 다음 여기로 돌아오세요.</string>
     <string name="unlimited_restored">Telebeam Unlimited의 잠금이 해제되었습니다.</string>
-    <string name="unlimited_not_found">이 Google 계정에서 구매 내역을 찾을 수 없습니다.</string>
+    <string name="unlimited_not_found">아직 구매 내역이 없습니다. 다른 기기에서 코드를 사용하셨나요? 같은 요금제를 선택하세요. Google Play에서 두 번 청구되지 않습니다.</string>
     <string name="unlimited_play_unavailable">지금은 Google Play에 연결할 수 없습니다. 잠시 후 다시 시도하세요.</string>
     <string name="unlimited_manage_in_play">요금제를 관리하려면 Google Play → 결제 및 정기 결제를 여세요.</string>
     <string name="section_mirroring">미러링</string>

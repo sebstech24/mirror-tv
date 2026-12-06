@@ -296,7 +296,7 @@
     <string name="redeem_settings_desc">Bạn có mã khuyến mãi hoặc mã quà tặng? Đổi mã qua Google Play.</string>
     <string name="redeem_elsewhere">Đổi mã tại play.google.com/redeem trên điện thoại hoặc máy tính, rồi quay lại đây.</string>
     <string name="unlimited_restored">Telebeam Unlimited đã được mở khóa.</string>
-    <string name="unlimited_not_found">Không tìm thấy giao dịch mua nào trên Tài khoản Google này.</string>
+    <string name="unlimited_not_found">Chưa tìm thấy giao dịch mua. Bạn đã đổi mã trên thiết bị khác? Hãy chọn đúng gói đó: Google Play sẽ không tính phí hai lần.</string>
     <string name="unlimited_play_unavailable">Hiện không kết nối được với Google Play. Hãy thử lại sau giây lát.</string>
     <string name="unlimited_manage_in_play">Mở Google Play → Thanh toán và gói thuê bao để quản lý gói của bạn.</string>
     <string name="section_mirroring">Phản chiếu</string>

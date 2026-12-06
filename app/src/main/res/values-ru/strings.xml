@@ -287,7 +287,7 @@
     <string name="redeem_settings_desc">Есть промокод или подарочный код? Активируйте его в Google Play.</string>
     <string name="redeem_elsewhere">Активируйте код на play.google.com/redeem с телефона или компьютера, затем вернитесь сюда.</string>
     <string name="unlimited_restored">Telebeam Unlimited разблокирован.</string>
-    <string name="unlimited_not_found">В этом аккаунте Google покупки не найдены.</string>
+    <string name="unlimited_not_found">Покупка пока не найдена. Активировали код на другом устройстве? Выберите этот тариф: Google Play не спишет деньги дважды.</string>
     <string name="unlimited_play_unavailable">Google Play сейчас недоступен. Повторите попытку чуть позже.</string>
     <string name="unlimited_manage_in_play">Откройте Google Play → «Платежи и подписки», чтобы управлять планом.</string>
     <string name="section_mirroring">Повтор экрана</string>

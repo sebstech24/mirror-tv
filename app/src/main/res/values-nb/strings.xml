@@ -299,7 +299,7 @@
     <string name="redeem_settings_desc">Har du en kampanje- eller gavekode? Løs den inn med Google Play.</string>
     <string name="redeem_elsewhere">Løs inn koden på play.google.com/redeem på en telefon eller datamaskin, og kom tilbake hit.</string>
     <string name="unlimited_restored">Telebeam Unlimited er låst opp.</string>
-    <string name="unlimited_not_found">Fant ingen kjøp på denne Google-kontoen.</string>
+    <string name="unlimited_not_found">Fant ingen kjøp ennå. Løst inn en kode et annet sted? Velg den planen: Google Play belaster deg ikke to ganger.</string>
     <string name="unlimited_play_unavailable">Får ikke kontakt med Google Play akkurat nå. Prøv igjen om litt.</string>
     <string name="unlimited_manage_in_play">Åpne Google Play → Betalinger og abonnementer for å administrere abonnementet ditt.</string>
     <string name="section_mirroring">Speiling</string>

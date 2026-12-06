@@ -284,7 +284,7 @@
     <string name="redeem_settings_desc">Hai un codice promozionale o una gift card? Riscattalo con Google Play.</string>
     <string name="redeem_elsewhere">Riscatta il codice su play.google.com/redeem da un telefono o computer, poi torna qui.</string>
     <string name="unlimited_restored">Telebeam Unlimited è sbloccato.</string>
-    <string name="unlimited_not_found">Nessun acquisto trovato su questo account Google.</string>
+    <string name="unlimited_not_found">Nessun acquisto trovato per ora. Hai riscattato un codice altrove? Scegli quel piano: Google Play non addebita due volte.</string>
     <string name="unlimited_play_unavailable">Google Play non è raggiungibile al momento. Riprova tra poco.</string>
     <string name="unlimited_manage_in_play">Apri Google Play → Pagamenti e abbonamenti per gestire il tuo piano.</string>
     <string name="section_mirroring">Duplicazione</string>

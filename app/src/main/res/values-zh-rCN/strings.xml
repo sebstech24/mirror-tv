@@ -296,7 +296,7 @@
     <string name="redeem_settings_desc">有优惠码或礼品码？可通过 Google Play 兑换。</string>
     <string name="redeem_elsewhere">请在手机或电脑上访问 play.google.com/redeem 兑换代码，然后返回此处。</string>
     <string name="unlimited_restored">Telebeam Unlimited 已解锁。</string>
-    <string name="unlimited_not_found">此 Google 帐号下未找到购买记录。</string>
+    <string name="unlimited_not_found">暂未找到购买记录。在其他设备上兑换了代码？请选择同一方案，Google Play 不会重复收费。</string>
     <string name="unlimited_play_unavailable">目前无法连接 Google Play。请稍后重试。</string>
     <string name="unlimited_manage_in_play">打开 Google Play →“付款和订阅”即可管理你的方案。</string>
     <string name="section_mirroring">镜像</string>
