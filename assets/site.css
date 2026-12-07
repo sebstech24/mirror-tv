@@ -1471,3 +1471,88 @@ a.get-soon[href]:hover{border-color:var(--accent);background:color-mix(in srgb,v
   font-weight:600;font-size:15px;line-height:1.35;text-decoration:none}
 .deal-bar:hover{text-decoration:underline}
 .deal-bar:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+
+/* ===== Download stage on computers: the kit default (Sebastian, 7 Dec 2026; frontend/README.md "The download area").
+   From controlmymac.com's "Download stage, look 3". Markup: build.py dl_stage and template/index.html.
+   Phones and tablets keep the hero and the tiles as before: the stage's wrappers vanish (display:contents) and its own
+   parts stay hidden. With a mouse or trackpad (and not on an iPhone, iPad or Android, which site.js marks .dl-hand)
+   the headline comes first, the hero frame sits in a drawn laptop, the app logo glows on a drawn phone (a TV for a TV
+   app) joined to it by a dotted line, and each device's download sits under it. ===== */
+.dl-art,.dl-computer,.dl-lid,.dl-display{display:contents}
+.dl-base,.dl-link,.dl-phone,.dl-steps,.dl-offer{display:none}
+.dl-link::before{content:"";position:absolute;inset:0 calc(-2*var(--dl-dash)) 0 0;
+  background:repeating-linear-gradient(90deg,var(--accent-2) 0 var(--dl-dash),transparent var(--dl-dash) calc(2*var(--dl-dash)));animation:dl-flow 1.6s linear infinite}
+@keyframes dl-flow{to{transform:translateX(calc(-2*var(--dl-dash)))}}
+.dl-logo-screen{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7cqw;overflow:hidden;
+  background:radial-gradient(90% 55% at 50% 42%,color-mix(in srgb,var(--accent-2) 55%,#0b0c1d) 0%,color-mix(in srgb,var(--accent-2) 22%,#0b0c1d) 55%,#0b0c1d 100%)}
+.dl-logo-glow{position:absolute;left:50%;top:42%;width:120cqw;height:120cqw;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(circle,color-mix(in srgb,var(--accent) 55%,transparent) 0%,color-mix(in srgb,var(--accent-2) 25%,transparent) 35%,transparent 65%);animation:dl-glow 4.8s ease-in-out infinite}
+.dl-logo{position:relative;width:52cqw;height:52cqw;border-radius:23%;
+  box-shadow:0 0 0 1px rgba(255,255,255,.14),0 6cqw 18cqw color-mix(in srgb,var(--accent) 55%,transparent),0 0 30cqw color-mix(in srgb,var(--accent-2) 45%,transparent)}
+.dl-logo-name{position:relative;font-weight:700;font-size:8.5cqw;letter-spacing:-.01em;color:rgba(255,255,255,.92);white-space:nowrap}
+@keyframes dl-glow{0%,100%{opacity:.75;transform:translate(-50%,-50%) scale(.94)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.04)}}
+@media (prefers-reduced-motion:reduce){.dl-logo-glow,.dl-link::before{animation:none}}
+@media (hover:hover) and (pointer:fine){
+  :root:not(.dl-hand) .dl-hero{--dl-comp:500px;--dl-side:300px;--dl-gap:40px;--dl-ph:128px;--dl-dash:8px;
+    --dl-reach:calc(var(--dl-gap) + (var(--dl-side) - var(--dl-ph))/2);display:flex;flex-direction:column}
+  :root:not(.dl-hand) .dl-hero>:is(.eyebrow,h1,.sub){order:-1}
+  :root:not(.dl-hand) .dl-hero>.eyebrow{margin-top:0}
+  :root:not(.dl-hand) .dl-hero>.sub{margin-bottom:var(--sp-2xl)}
+  :root:not(.dl-hand) .dl-hero>.get,:root:not(.dl-hand) .dl-final>:is(.cta,.cta-note){display:none}
+  :root:not(.dl-hand) .dl-cols{display:grid;grid-template-columns:minmax(0,var(--dl-comp)) var(--dl-side);column-gap:var(--dl-gap);justify-content:center}
+  :root:not(.dl-hand) .dl-cols.dl-solo{grid-template-columns:var(--dl-side)}
+  :root:not(.dl-hand) .dl-art{position:relative;align-items:end}
+  :root:not(.dl-hand) .dl-art::before{content:"";position:absolute;inset:8% 0 0;z-index:0;pointer-events:none;
+    background:radial-gradient(52% 70% at 50% 100%,color-mix(in srgb,var(--accent-2) 20%,transparent),transparent 72%)}
+  :root:not(.dl-hand) .dl-art::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+    background:linear-gradient(90deg,transparent,var(--line) 14%,var(--line) 86%,transparent)}
+  :root:not(.dl-hand) .dl-computer{display:block;position:relative;z-index:1;container-type:inline-size}
+  :root:not(.dl-hand) .dl-solo .dl-computer{display:none}
+  :root:not(.dl-hand) .dl-lid{display:block;margin:0 4.5cqw;padding:1.5cqw;border-radius:2.6cqw 2.6cqw .8cqw .8cqw;background:#0b0c11;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 0 0 1px #262a36,var(--shadow-float)}
+  :root:not(.dl-hand) .dl-display{display:block;position:relative;border-radius:1.3cqw;overflow:hidden;background:#000}
+  :root:not(.dl-hand) .dl-display .hero-video{max-width:none;margin:0;border:0;border-radius:0;box-shadow:none}
+  :root:not(.dl-hand) .dl-display .hv-cap-below{display:none}
+  :root:not(.dl-hand) .dl-base{display:block;height:2.4cqw;border-radius:.5cqw .5cqw 2.2cqw 2.2cqw;background:linear-gradient(#4a5062,#262a36);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+  :root:not(.dl-hand) .dl-linked .dl-link{display:block;position:absolute;z-index:-1;top:52%;left:calc(100% - 4.5cqw);width:calc(4.5cqw + var(--dl-reach));height:2px;overflow:hidden;border-radius:2px}
+  :root:not(.dl-hand) .dl-phone{display:block;position:relative;z-index:1;justify-self:center;width:var(--dl-ph);container-type:inline-size}
+  :root:not(.dl-hand) .dl-solo .dl-phone{width:150px}
+  :root:not(.dl-hand) .dl-handset{aspect-ratio:9/19;padding:4cqw;border-radius:16cqw;background:#0b0c11;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),0 0 0 1px #262a36,var(--shadow-float)}
+  :root:not(.dl-hand) .dl-handset-screen{position:relative;height:100%;border-radius:12.5cqw;overflow:hidden}
+  :root:not(.dl-hand) .dl-phone.dl-tvset,:root:not(.dl-hand) .dl-solo .dl-phone.dl-tvset{width:100%}
+  :root:not(.dl-hand) .dl-tvscreen{aspect-ratio:16/9;padding:1.2cqw;border-radius:1cqw;background:#0b0c11;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 0 0 1px #262a36,var(--shadow-float)}
+  :root:not(.dl-hand) .dl-tvscreen .dl-logo-screen{border-radius:.6cqw;gap:3cqw}
+  :root:not(.dl-hand) .dl-tvset .dl-logo{width:20cqw;height:20cqw}
+  :root:not(.dl-hand) .dl-tvset .dl-logo-name{font-size:4cqw}
+  :root:not(.dl-hand) .dl-tvset .dl-logo-glow{width:60cqw;height:60cqw}
+  :root:not(.dl-hand) .dl-tvfoot{height:2cqw;margin:0 36%;border-radius:0 0 1cqw 1cqw;background:linear-gradient(#4a5062,#262a36)}
+  :root:not(.dl-hand) .dl-steps{display:grid;margin-top:var(--sp-xl);row-gap:var(--sp-l)}
+  :root:not(.dl-hand) .dl-final .dl-steps{margin-top:var(--sp-xl)}
+  :root:not(.dl-hand) .dl-offer{display:flex;flex-direction:column;align-items:center;margin-top:var(--sp-xl)}
+  :root:not(.dl-hand) .dl-offer:empty{display:none}
+  @media (prefers-color-scheme:light){
+    :root:not(.dl-hand) :is(.dl-base,.dl-tvfoot){background:linear-gradient(#f1f3f7,#c3c8d3);box-shadow:inset 0 1px 0 #fff,0 0 0 1px rgba(13,18,32,.1)}
+  }
+}
+.dl-step{display:flex;flex-direction:column;align-items:center;gap:var(--sp-m);min-width:0;text-align:center}
+.dl-on-comp{grid-column:1}.dl-on-side{grid-column:2}.dl-solo .dl-on-side{grid-column:1}
+.dl-step-title{margin:0;font-size:17px;font-weight:650;line-height:24px;letter-spacing:-.01em;color:var(--text);text-wrap:balance}
+.dl-num{display:inline-grid;place-items:center;width:24px;height:24px;margin-inline-end:var(--sp-s);vertical-align:top;border-radius:50%;
+  font-size:13px;font-weight:700;line-height:1;color:var(--text);background:color-mix(in srgb,var(--accent) 22%,transparent)}
+.dl-step-body{display:flex;flex-direction:column;align-items:center;gap:var(--sp-m);width:100%;min-width:0}
+.dl-btn{min-height:56px;padding:12px 28px;border-radius:var(--r-card);font-size:17px;line-height:1.2;max-width:100%;white-space:normal;text-align:center}
+.dl-meta,.dl-alt,.dl-caption{margin:0;color:var(--muted);text-wrap:balance}
+.dl-meta,.dl-caption{font-size:13px;line-height:1.5}
+.dl-alt{font-size:14px;line-height:1.5}
+.dl-meta a,.dl-alt a{color:var(--text);font-weight:600;text-underline-offset:3px}
+.dl-get{display:flex;align-items:center;justify-content:center;gap:var(--sp-l)}
+.dl-qr{flex:none;padding:6px;border-radius:var(--r-control);background:#fff;box-shadow:0 0 0 1px var(--line)}
+.dl-qr img{display:block;width:88px;height:88px}
+.dl-badges{display:flex;flex-direction:column;align-items:flex-start;gap:var(--sp-m)}
+.dl-caption{max-width:30ch}
+@media (hover:hover) and (pointer:fine) and (max-width:720px){
+  :root:not(.dl-hand) .dl-hero{--dl-gap:16px;--dl-ph:100%;--dl-reach:var(--dl-gap);--dl-dash:4px}
+  :root:not(.dl-hand) .dl-art:not(.dl-solo){grid-template-columns:minmax(0,1fr) 20%}
+  :root:not(.dl-hand) .dl-steps{grid-template-columns:minmax(0,1fr);row-gap:var(--sp-xl)}
+  :root:not(.dl-hand) .dl-steps .dl-step{grid-column:1}
+}

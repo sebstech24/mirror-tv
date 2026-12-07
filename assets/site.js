@@ -118,6 +118,40 @@
     for (var m = 0; m < macInArea.length; m++) { macInArea[m].className = "btn btn-quiet"; }
   }
 
+  // Download stage on computers (build.py dl_stage; site.css shows it with a mouse or trackpad). An iPhone, iPad or
+  // Android device keeps the tiles even with a trackpad. On a computer the step under the laptop is this computer's
+  // (the Mac one without JS), and the free-month button, which offer.js puts under the first badge in the tiles,
+  // moves under the stage.
+  if (document.querySelector("[data-dl-steps]")) {
+    if (isIOS || /Android/i.test(navigator.userAgent) || (previewAs && /^(ios|android)$/.test(previewAs[1]))) {
+      document.documentElement.classList.add("dl-hand");
+    } else {
+      var dlDev = platform.toLowerCase().indexOf("win") === 0 ? "windows" : "mac";
+      var dlGroups = document.querySelectorAll("[data-dl-steps]");
+      for (var dg = 0; dg < dlGroups.length; dg++) {
+        var dlComp = dlGroups[dg].querySelectorAll(".dl-on-comp");
+        var dlMine = dlGroups[dg].querySelector('.dl-on-comp[data-dev="' + dlDev + '"]') || dlComp[0];
+        for (var dc = 0; dc < dlComp.length; dc++) { dlComp[dc].hidden = dlComp[dc] !== dlMine; }
+      }
+      var dlSlot = document.querySelector(".dl-offer");
+      var dlGet = document.querySelector(".hero .get");
+      if (dlSlot && dlGet && window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches) {
+        var dlMove = function () {
+          var gift = dlGet.querySelector("[data-offer-link]");
+          if (!gift) { return false; }
+          var giftNote = gift.nextElementSibling;
+          dlSlot.appendChild(gift);
+          if (giftNote && giftNote.classList.contains("offer-note")) { dlSlot.appendChild(giftNote); }
+          return true;
+        };
+        if (!dlMove() && window.MutationObserver) {
+          var dlWatch = new MutationObserver(function () { if (dlMove()) { dlWatch.disconnect(); } });
+          dlWatch.observe(dlGet, { childList: true, subtree: true });
+        }
+      }
+    }
+  }
+
   // Donate seam. Buttons ship hidden with data-donate-url set to a placeholder;
   // once the attribute holds a real URL they appear. No dead links, ever.
   var donateEls = document.querySelectorAll("[data-donate-url]");

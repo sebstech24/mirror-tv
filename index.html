@@ -90,11 +90,19 @@
 </header>
 
 <main id="main">
-  <section class="hero wrap hero-v">
+  <section class="hero wrap hero-v dl-hero">
+    <!-- download stage (computers only, see build.py dl_stage): on phones and tablets these wrappers vanish and the hero is as before -->
+    <div class="dl-art dl-cols dl-solo">
+      <div class="dl-computer"><div class="dl-lid"><div class="dl-display">
     <div class="hero-video hero-still hero-cap-below">
       <img src="/img/shots/tv-home-hero.jpg" alt="Telebeam on a TV: the TV’s name, Bedroom TV, and three steps to mirror your Mac: click Control Center, click Screen Mirroring, choose Bedroom TV" width="1600" height="900" fetchpriority="high" decoding="async">
     </div>
     <p class="hv-cap hv-cap-below"><span class="hv-cap-1">Your Mac on the big screen.</span><span class="hv-cap-2">No extra box.</span></p>
+      </div></div><div class="dl-base"></div><span class="dl-link" aria-hidden="true"></span></div>
+      <div class="dl-phone dl-tvset" aria-hidden="true"><div class="dl-tvscreen"><div class="dl-logo-screen"><span class="dl-logo-glow"></span><img class="dl-logo" src="/img/icon-512.png" alt="" width="512" height="512" loading="lazy"><span class="dl-logo-name">Telebeam</span></div></div><div class="dl-tvfoot"></div></div>
+    </div>
+    <div class="dl-steps dl-cols dl-solo" data-dl-steps><div class="dl-step dl-on-side"><p class="dl-step-title">Google TV and Android TV</p><div class="dl-step-body"><div class="dl-get"><span class="dl-qr"><img src="/assets/qr-app.svg" alt="QR code that opens the phone app in your app store" width="88" height="88" loading="lazy"></span><div class="dl-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.sebstech.telebeam&amp;utm_source=telebeam.app&amp;utm_medium=web" aria-label="Get Telebeam on Google Play"><img src="/assets/badges/google-play/en.png" alt="" width="169.2" height="65.5" style="width:169.2px;height:65.5px;margin:-10.7px -10.7px"></a></div></div><p class="dl-meta">Install it on the TV. Nothing to install on the Mac.</p></div></div></div>
+    <div class="dl-offer"></div>
 
     <!-- get:start (built by build.py from app.json "tiles"; change app.json, not this block) -->
     <div class="get" id="get">
@@ -281,9 +289,10 @@
 
   <section>
     <div class="wrap">
-      <div class="final">
+      <div class="final dl-final">
         <h2 class="h2">Put your Mac on the big screen</h2>
         <p class="lead">Open Telebeam on your TV, pick it in Screen Mirroring, done.</p>
+        <div class="dl-steps dl-cols dl-solo" data-dl-steps><div class="dl-step dl-on-side"><p class="dl-step-title">Google TV and Android TV</p><div class="dl-step-body"><div class="dl-get"><span class="dl-qr"><img src="/assets/qr-app.svg" alt="QR code that opens the phone app in your app store" width="88" height="88" loading="lazy"></span><div class="dl-badges"><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.sebstech.telebeam&amp;utm_source=telebeam.app&amp;utm_medium=web" aria-label="Get Telebeam on Google Play"><img src="/assets/badges/google-play/en.png" alt="" width="169.2" height="65.5" style="width:169.2px;height:65.5px;margin:-10.7px -10.7px"></a></div></div><p class="dl-meta">Install it on the TV. Nothing to install on the Mac.</p></div></div></div>
         <div class="cta">
           <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.sebstech.telebeam&utm_source=telebeam.app&utm_medium=web">Get it on Google&nbsp;Play</a>
         </div>
