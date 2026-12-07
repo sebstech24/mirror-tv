@@ -65,8 +65,12 @@
   function handoffClick(e) {
     e.preventDefault();
     var el = this;
-    // The page to open on the Mac is the button's own link (the app's download page).
-    var url = new URL(el.getAttribute("href"), location.href).href;
+    // The page to open on the Mac is the button's own link (the app's download page), marked with this
+    // page's language so the Mac opens it in that language, English too (i18n.js reads ?lang=).
+    var u = new URL(el.getAttribute("href"), location.href);
+    var here = document.querySelector("nav.flangs a[aria-current]");
+    if (here && !/\.\w+$/.test(u.pathname)) { u.searchParams.set("lang", here.getAttribute("data-code")); } // a file (.dmg) has no language
+    var url = u.href;
     if (canShare) {
       navigator.share({ title: appName, url: url })
         .catch(function () { /* visitor closed the sheet — fine */ });
@@ -93,6 +97,11 @@
     }
     var dlAlts = document.querySelectorAll("[data-dl-alt]");
     for (var a = 0; a < dlAlts.length; a++) { dlAlts[a].hidden = false; }
+    // On an iPhone or iPad the App Store comes first: in the store tiles the hand-off to the Mac steps back.
+    if (isIOS) {
+      var macTile = document.querySelectorAll(".get [data-dl-cta]");
+      for (var mt = 0; mt < macTile.length; mt++) { macTile[mt].className = "btn btn-quiet"; }
+    }
     var dlNotes = document.querySelectorAll("[data-dl-note]");
     // The AirDrop note is only true on an iPhone or iPad; Windows and Android visitors get the plain one.
     var noteText = canShare && isIOS ? dlCopy[3] : dlCopy[4];

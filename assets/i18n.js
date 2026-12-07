@@ -58,7 +58,13 @@
   // First-visit / remembered redirect: only ever triggered from an English (unprefixed) URL,
   // so a visitor deliberately on /de/… is never bounced away.
   var stored = getStored();
-  if (current === "en") {
+  // A link sent from another device ("Send it to your Mac") names the language it was sent from: that wins,
+  // so a link sent from an English page doesn't open in the language this Mac remembers.
+  var asked = /[?&]lang=([a-z]{2,3}(?:-[a-z0-9]{2,4})?)(?:&|$)/.exec(location.search);
+  if (asked && byCode[asked[1]]) {
+    setStored(asked[1]);
+    if (asked[1] !== current) { go(asked[1]); return; }
+  } else if (current === "en") {
     if (stored && stored !== "en" && byCode[stored]) { go(stored); return; }
     if (!stored) {
       var want = detect();
